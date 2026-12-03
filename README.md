@@ -1,6 +1,6 @@
 # STORYBOARD — MV เพลง “ร่างทอง”
 ## PHUSILA SOUNDWORKS | ตัวละครหลัก: หลวงพี่เปรี้ยว, อิคิวเด็กวัด, ไอ้ดำ
-
+ฟังเพลงเต็ม https://www.youtube.com/watch?v=HdyUbdQoukQ
 **แนวทาง:** Modern Southern Thai Comedy Storytelling / Slice of Life / Heartwarming  
 **สถานที่หลัก:** วัดชนบทภาคใต้ — ศาลาไม้ กุฏิ ลานวัด และทางเดินรอบวัด  
 **ความยาวตามซับ:** 00:00–03:22.033  
